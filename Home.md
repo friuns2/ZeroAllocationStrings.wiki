@@ -1,6 +1,14 @@
 ## windows mongo php
 
-![](https://user-images.githubusercontent.com/16543239/133377672-27e366bd-9cae-4fcb-80ee-099810fee0ca.png)
+you need to download this [https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip](https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip) replace it in D:\\WinNMP\\bin\\PHP\\64bit-php-7.4\\ext then select php version(edited)
+
+![](https://media.discordapp.net/attachments/718011926143172648/887567706864369674/unknown.png)
+
+and execute this command in www directory composer require mongodb/mongodb
+
+[https://www.php.net/manual/en/mongodb.tutorial.library.php](https://www.php.net/manual/en/mongodb.tutorial.library.php)(edited)
+
+![](https://media.discordapp.net/attachments/718011926143172648/887569089957077002/unknown.png?width=400&height=133)
 
 ## build aar
 
