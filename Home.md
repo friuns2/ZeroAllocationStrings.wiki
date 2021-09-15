@@ -1,6 +1,6 @@
 ## windows mongo php
 
-you need to download this [https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip](https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip) replace it in D:\\WinNMP\\bin\\PHP\\64bit-php-7.4\\ext then select php version(edited)
+you need to download this [https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip](https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip) replace it in D:\\WinNMP\\bin\\PHP\\64bit-php-7.4\\ext then select php version
 
 ![](https://media.discordapp.net/attachments/718011926143172648/887567706864369674/unknown.png)
 
