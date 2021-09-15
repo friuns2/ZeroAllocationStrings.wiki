@@ -6,7 +6,7 @@ you need to download this [https://windows.php.net/downloads/pecl/releases/mongo
 
 and execute this command in www directory composer require mongodb/mongodb
 
-[https://www.php.net/manual/en/mongodb.tutorial.library.php](https://www.php.net/manual/en/mongodb.tutorial.library.php)(edited)
+[https://www.php.net/manual/en/mongodb.tutorial.library.php](https://www.php.net/manual/en/mongodb.tutorial.library.php)
 
 ![](https://media.discordapp.net/attachments/718011926143172648/887569089957077002/unknown.png?width=400&height=133)
 
