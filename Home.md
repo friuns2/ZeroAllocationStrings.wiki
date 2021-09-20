@@ -1,3 +1,7 @@
+## Find offset of field
+
+<table><tbody><tr><td>var test = new Test();</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr></tbody></table>
+
 ## Importing dll with System.Drawing references
 
 ![](https://user-images.githubusercontent.com/16543239/134000203-8e4828c9-5bf3-4473-9040-3f3dc806d13a.png)
