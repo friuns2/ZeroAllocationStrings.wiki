@@ -1,6 +1,11 @@
 ## Find offset of field
 
-<table><tbody><tr><td>var test = new Test();</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr></tbody></table>
+```c#
+     var test = new Test();
+        var ptr = *(void**) Unsafe.AsPointer(ref test);
+        var ptr2 =  Unsafe.AsPointer(ref test.b);
+        int offset = (int) ( (long)ptr2 - (long) ptr);
+```
 
 ## Importing dll with System.Drawing references
 
