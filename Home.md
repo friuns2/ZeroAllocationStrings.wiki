@@ -1,9 +1,13 @@
+## Debug symbols location for android studio
+
+Library\\il2cpp\_android\_arm64-v8a\\il2cpp\_cache\\linkresult\_84DC19C374A37C3CE48F82DF78FBE560
+
 ## Fix string hash code for core
 
 ```c#
 private static void UnrandomizeStringHashCode()
     {
-        
+
         var corelib = AppDomain.CurrentDomain.Load("System.Private.CoreLib");
         try
         {
