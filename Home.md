@@ -1,3 +1,36 @@
+## Fix string hash code for core
+
+```c#
+private static void UnrandomizeStringHashCode()
+    {
+        
+        var corelib = AppDomain.CurrentDomain.Load("System.Private.CoreLib");
+        try
+        {
+            var type = corelib.GetType("System.Collections.HashHelpers");
+            var hashHelpers = type.GetFields(BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public);
+            var fi = hashHelpers.First(a => a.Name.Contains("s_UseRandomizedStringHashing"));
+            fi.SetValue(null, false);
+        }
+        catch (Exception e)
+        {
+            // not a 2.0 core
+        }
+        try
+        {
+            var marvin = corelib.GetType("System.Marvin");
+            var fieldInfos = marvin.GetFields(BindingFlags.Static | BindingFlags.NonPublic);
+            fieldInfos.First(a => a.Name.Contains("DefaultSeed"))
+                .SetValue(null, (ulong) 1);
+        }
+        catch (Exception e)
+        {
+            // not a 2.1 core 
+        }
+        Console.WriteLine("string.GetHashCodeCheck " + "HashCode".GetHashCode());
+    }
+```
+
 ## Find offset of field
 
 ```c#
