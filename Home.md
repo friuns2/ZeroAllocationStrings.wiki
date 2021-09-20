@@ -1,3 +1,9 @@
+## Importing dll with System.Drawing references
+
+![](https://user-images.githubusercontent.com/16543239/134000203-8e4828c9-5bf3-4473-9040-3f3dc806d13a.png)
+
+![](https://user-images.githubusercontent.com/16543239/134000194-d14a7649-1edf-4e71-8431-a291d3caeb9f.png)
+
 ## windows mongo php
 
 you need to download this [https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip](https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip) replace it in D:\\WinNMP\\bin\\PHP\\64bit-php-7.4\\ext then select php version
