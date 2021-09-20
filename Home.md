@@ -2,6 +2,8 @@
 
 Library\\il2cpp\_android\_arm64-v8a\\il2cpp\_cache\\linkresult\_84DC19C374A37C3CE48F82DF78FBE560
 
+C:\\Program Files\\2019.4.30f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\Variations\\il2cpp\\Development\\Libs\\arm64-v8a
+
 ## Fix string hash code for core
 
 ```c#
