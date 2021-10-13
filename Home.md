@@ -1,3 +1,11 @@
+## Hook
+
+[https://github.com/BepInEx/BepInEx/blob/master/BepInEx.IL2CPP/Hook/IL2CPPDetourMethodPatcher.cs](https://github.com/BepInEx/BepInEx/blob/master/BepInEx.IL2CPP/Hook/IL2CPPDetourMethodPatcher.cs)
+
+[https://github.com/MonoMod/MonoMod.Common/blob/master/RuntimeDetour/Platforms/Native/DetourNativeARMPlatform.cs](https://github.com/MonoMod/MonoMod.Common/blob/master/RuntimeDetour/Platforms/Native/DetourNativeARMPlatform.cs)
+
+https://github.com/Misaka-Mikoto-Tech/MonoHook/blob/master/Assets/Scripts/UnityHook/MethodHook.cs
+
 ## Debug symbols location for android studio
 
 https://github.com/bandures/Unity-ProfilingTools/blob/master/Documentation~/com.unity.profilingtools.md
