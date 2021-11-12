@@ -1,4 +1,4 @@
-## Pointers cheat sheet
+## Pointers
 
 ```c#
 int a=0;
