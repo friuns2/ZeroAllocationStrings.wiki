@@ -3,7 +3,8 @@
 ```c#
 int a=0;
 int* b = &a;
-Debug.Log(new IntPtr(b));
+Debug.Log(new IntPtr(b)); // or (long)b
+
 
 *(byte *)2866918218400 = 2;
 byte * p = (byte *)2866918218400;
