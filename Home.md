@@ -16,7 +16,7 @@ Debug.Log("LuaExecute "+*p);//2
 ```
 
 ```c#
-   fixed (void* d = bytes) //same as unsafe.AsPointer but alligned
+   fixed (void* d = bytes) //same as unsafe.AsPointer but alligned +16
         {
             *(long*) d = 0x01020304;
         }
