@@ -22,7 +22,7 @@ Debug.Log("LuaExecute "+*p);//2
         }
         foreach (var v in bytes)
         {
-            Console.WriteLine(v); //4 3 2 1
+            Console.WriteLine(v); //4 3 2 1 0 0 0 0 
         }
 ```
 
