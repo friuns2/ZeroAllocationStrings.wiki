@@ -1,3 +1,15 @@
+## Pointers cheat sheet
+
+```c#
+int a=0;
+int* b = &a;
+Debug.Log(new IntPtr(b));
+
+*(byte *)2866918218400 = 2;
+byte * p = (byte *)2866918218400;
+Debug.Log("LuaExecute "+*p);//2
+```
+
 ## Hook
 
 [https://github.com/MonoMod/MonoMod.Common/blob/master/RuntimeDetour/Platforms/Native/DetourNativeARMPlatform.cs](https://github.com/MonoMod/MonoMod.Common/blob/master/RuntimeDetour/Platforms/Native/DetourNativeARMPlatform.cs)
