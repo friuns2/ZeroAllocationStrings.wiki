@@ -5,14 +5,25 @@ int a=0;
 int* b = &a;
 Debug.Log(new IntPtr(b)); // or (long)b
 
-   public static long value=23;
-   long* ptr = (long*) Unsafe.AsPointer(ref Test4.value);
-   Debug.Log(*ptr);//23
-      
-      
+public static long value=23;
+long* ptr = (long*) Unsafe.AsPointer(ref Test4.value);
+Debug.Log(*ptr);//23
+
+
 *(byte *)2866918218400 = 2;
 byte * p = (byte *)2866918218400;
 Debug.Log("LuaExecute "+*p);//2
+```
+
+```c#
+   fixed (void* d = bytes) //same as unsafe.AsPointer but alligned
+        {
+            *(long*) d = 0x01020304;
+        }
+        foreach (var v in bytes)
+        {
+            Console.WriteLine(v); //4 3 2 1
+        }
 ```
 
 ## Hook
