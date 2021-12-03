@@ -16,7 +16,7 @@ Debug.Log(*ptr);//23
 
 *(byte *)2866918218400 = 2; //write byte to address 
 byte * p = (byte *)2866918218400;  //read byte from address 
-Debug.Log("LuaExecute "+*p);//2
+Debug.Log(*p);//2
 ```
 
 ```c#
