@@ -1,6 +1,9 @@
 ## Pointers
 
 ```c#
+object o = 23;
+Unsafe.Read<StrongBox<int>>(Unsafe.AsPointer(ref o)); //Unsafe.Unbox
+
 int a=0;
 int* b = &a;
 Debug.Log(new IntPtr(b)); // or (long)b
