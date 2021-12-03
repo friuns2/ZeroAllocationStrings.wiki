@@ -20,15 +20,11 @@ Debug.Log("LuaExecute "+*p);//2
 ```
 
 ```c#
-     byte[] bytes = new byte[22];
+byte[] bytes = new byte[8];
         fixed (void* z = bytes) //same as unsafe.AsPointer but alligned +16
-        {
             *(long*) z = 0x01020304;
-        }
         foreach (var v in bytes)
-        {
-            Console.WriteLine(v); //4 3 2 1 0 0 0 0 
-        }
+            Console.WriteLine(v); //4 3 2 1 0 0 0 0
 ```
 
 ## Hook
