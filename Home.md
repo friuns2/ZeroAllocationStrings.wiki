@@ -2,7 +2,8 @@
 
 ```c#
 object o = 23;
-Unsafe.Read<StrongBox<int>>(Unsafe.AsPointer(ref o)); //Unsafe.Unbox
+var v = Unsafe.Read<StrongBox<int>>(Unsafe.AsPointer(ref o)); //Unsafe.Unbox
+Debug.Log(v.Value);
 
 int a=0;
 int* b = &a;
