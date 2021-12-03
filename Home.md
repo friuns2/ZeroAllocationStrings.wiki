@@ -2,7 +2,7 @@
 
 ```c#
 object o = 23;
-var v = Unsafe.Read<StrongBox<int>>(Unsafe.AsPointer(ref o)); //Unsafe.Unbox
+var v = Unsafe.Read<StrongBox<int>>(Unsafe.AsPointer(ref o)); // cast object to StrongBox<int>, Unsafe.Unbox
 Debug.Log(v.Value);
 
 int a=0;
