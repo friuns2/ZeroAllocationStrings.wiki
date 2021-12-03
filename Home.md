@@ -20,10 +20,10 @@ Debug.Log("LuaExecute "+*p);//2
 ```
 
 ```c#
-	byte[] bytes = new byte[8];
-   fixed (void* d = bytes) //same as unsafe.AsPointer but alligned +16
+     byte[] bytes = new byte[22];
+        fixed (void* z = bytes) //same as unsafe.AsPointer but alligned +16
         {
-            *(long*) d = 0x01020304;
+            *(long*) z = 0x01020304;
         }
         foreach (var v in bytes)
         {
