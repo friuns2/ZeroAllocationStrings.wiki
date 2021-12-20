@@ -60,7 +60,7 @@ C:\\Program Files\\2019.4.30f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\Va
 
 ## apache unlimited connections + php
 
-https://www.garron.me/en/blog/ubuntu-lamp-apache2-mpm-worker-and-php-fpm.html
+https://askubuntu.com/questions/378734/how-to-configure-apache-to-run-php-as-fastcgi-on-ubuntu-12-04-via-terminal
 
 ## windows mongo php
 
