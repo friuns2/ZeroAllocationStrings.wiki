@@ -58,6 +58,10 @@ C:\\Program Files\\2019.4.30f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\Va
 
 ![](https://user-images.githubusercontent.com/16543239/134000194-d14a7649-1edf-4e71-8431-a291d3caeb9f.png)
 
+## apache unlimited connections + php
+
+https://www.garron.me/en/blog/ubuntu-lamp-apache2-mpm-worker-and-php-fpm.html
+
 ## windows mongo php
 
 you need to download this [https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip](https://windows.php.net/downloads/pecl/releases/mongodb/1.10.0/php_mongodb-1.10.0-7.4-nts-vc15-x64.zip) replace it in D:\\WinNMP\\bin\\PHP\\64bit-php-7.4\\ext then select php version
