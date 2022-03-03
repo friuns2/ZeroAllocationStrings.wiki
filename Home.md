@@ -1,3 +1,6 @@
+## debug
+adb forward --list
+
 ## rdp
 http://woshub.com/how-to-allow-multiple-rdp-sessions-in-windows-10/
 
