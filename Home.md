@@ -1,4 +1,4 @@
-## debug
+
 adb forward --list
 
 ## rdp
