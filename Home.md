@@ -1,5 +1,6 @@
-
+adb connect 127.0.0.1:5555
 adb forward --list
+
 
 ## rdp
 http://woshub.com/how-to-allow-multiple-rdp-sessions-in-windows-10/
