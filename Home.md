@@ -1,5 +1,7 @@
+## cloud flare ufw
 bash <(curl -sSL https://raw.githubusercontent.com/Paul-Reed/cloudflare-ufw/master/cloudflare-ufw.sh)
 
+## adb
 adb connect 127.0.0.1:5555
 adb forward --list
 
