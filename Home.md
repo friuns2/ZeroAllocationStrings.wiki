@@ -1,8 +1,9 @@
-
+copy files
+scp -r /var/www/vhosts/[tmrace.net/httpdocs/tm/usermaps](http://tmrace.net/httpdocs/tm/usermaps) root@195.154.102.125:/var/www/html/tm
 
 
 ## cloud flare ufw
-bash <(curl -sSL https://raw.githubusercontent.com/Paul-Reed/cloudflare-ufw/master/cloudflare-ufw.sh)
+`bash <(curl -sSL https://raw.githubusercontent.com/Paul-Reed/cloudflare-ufw/master/cloudflare-ufw.sh)`
 
 ## adb
 adb connect 127.0.0.1:5555
