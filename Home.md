@@ -1,5 +1,5 @@
 copy files
-`scp -r /var/www/vhosts/[tmrace.net/httpdocs/tm/usermaps](http://tmrace.net/httpdocs/tm/usermaps) root@195.***125:/var/www/html/tm`
+scp -r /var/www/vhosts/tmrace.net/httpdocs/tm/usermaps root@.125:/var/www/html/tm
 
 
 ## cloud flare ufw
