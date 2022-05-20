@@ -1,6 +1,6 @@
 ## copy files
 
-scp -r root@163.198:/var/www/html/ c:/backup 
+scp -r root@163.198:/var/www/html/ c:/backup  (use mobaxterm pscp for windows)
 
 
 
