@@ -1,7 +1,8 @@
 ## angular add html pages
+`
 styles work in <head> when: relative links must start with /, need remove <body> tag
 modify app root: <app-root style="width: 100%; height: 100%"></app-root>
-
+`
 ## copy files
 
 scp -r root@163.198:/var/www/html/ c:/backup  (use mobaxterm pscp for windows)
