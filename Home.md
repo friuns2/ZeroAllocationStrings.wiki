@@ -1,3 +1,7 @@
+##vpn 
+host/connect
+https://pureinfotech.com/setup-vpn-server-windows-10/
+
 ## angular add html pages
 1. styles work in \<head\>
 2. need remove \<body\> tag
